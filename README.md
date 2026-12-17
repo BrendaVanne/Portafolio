@@ -1,6 +1,6 @@
 # 📊 Portafolio de Business Intelligence & Análisis de Datos
 
-¡Hola! Soy **Brenda Cuenca**, egresada de Ingeniería en Estadística por la Universidad Central del Ecuador. Especializada en el diseño e implementación de dashboards estratégicos, automatización de indicadores y modelado de datos.
+¡Hola! Soy **Brenda Cuenca**, Ingeniera en Estadistica. Especializada en el diseño e implementación de dashboards estratégicos, automatización de indicadores y modelado de datos.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
